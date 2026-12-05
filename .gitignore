@@ -1,1 +1,17 @@
-.venv
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller (pliki budowania .exe)
+build/
+dist/
+*.spec
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

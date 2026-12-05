@@ -1,0 +1,81 @@
+{
+  "ui": {
+    "window_title": "The After-Work Drink Advisor",
+    "btn_next": "Next",
+    "btn_back": "Back",
+    "btn_restart": "Start Over",
+    "btn_retry": "Try Again",
+    "language_label": "Language:"
+  },
+  "questions": {
+    "companion": {
+      "text": "Who are you going out for drinks with?",
+      "answers": {
+        "boss": "Your boss",
+        "group": "A group",
+        "colleague": "A colleague",
+        "client": "A client or business contact"
+      }
+    }
+  },
+  "conclusions": {
+    "martini": {
+      "title": "1. Martini",
+      "description": "Someone who orders a vodka martini has an agenda...",
+      "image": "resources/images/martini.png"
+    },
+    "wine": {
+      "title": "2. Wine",
+      "description": "Wine is an agenda-free order...",
+      "image": "resources/images/wine.png"
+    },
+    "beer": {
+      "title": "3. Beer",
+      "description": "Grabbing beer is a friendly gesture...",
+      "image": "resources/images/beer.png"
+    },
+    "bubbly": {
+      "title": "4. Bubbly",
+      "description": "When celebrating with a sparkler...",
+      "image": "resources/images/bubbly.png"
+    },
+    "fancy-cocktail": {
+      "title": "5. Fancy Cocktail",
+      "description": "A more-than-three-ingredient cocktail...",
+      "image": "resources/images/fancy_cocktail.png"
+    },
+    "highball": {
+      "title": "6. Highball",
+      "description": "If you're in it for the long haul...",
+      "image": "resources/images/highball.png"
+    },
+    "lowball": {
+      "title": "7. Lowball",
+      "description": "Scotch and bourbon on the rocks...",
+      "image": "resources/images/lowball.png"
+    },
+    "non-alcoholic": {
+      "title": "8. Non-Alcoholic",
+      "description": "Bartender Mindy Kucan of Anvil...",
+      "image": "resources/images/non_alcoholic.png"
+    }
+  },
+  "stops": {
+    "stop-do-in-office": {
+      "title": "STOP",
+      "description": "Do this in the office.",
+      "image": "resources/images/stop.png"
+    },
+    "stop-get-a-life": {
+      "title": "STOP",
+      "description": "Get a life.",
+      "image": "resources/images/stop.png"
+    }
+  },
+  "retries": {
+    "retry-not-honest": {
+      "title": "Hold on!",
+      "description": "You aren't being honest. Try again."
+    }
+  }
+}
