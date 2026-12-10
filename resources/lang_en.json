@@ -16,6 +16,69 @@
         "colleague": "A colleague",
         "client": "A client or business contact"
       }
+    },
+    "boss-ask-to-drinks": {
+      "text": "Did he or she ask you to drinks?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-celebrating": {
+      "text": "Are you celebrating something?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-worried-trouble": {
+      "text": "Are you worried you're in trouble?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-talk-back": {
+      "text": "Will you talk back?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-asking-raise": {
+      "text": "Are you asking for a raise?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-just-promotion": {
+      "text": "Just a promotion?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-seduce": {
+      "text": "Are you trying to seduce your boss?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-good-idea": {
+      "text": "Are you sure this is a good idea?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "boss-sleep-with-you": {
+      "text": "Is he or she trying to sleep with you?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
     }
   },
   "conclusions": {
