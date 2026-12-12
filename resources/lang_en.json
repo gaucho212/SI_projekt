@@ -164,6 +164,126 @@
         "yes": "Yes",
         "no": "No"
       }
+    },
+    "group-official-function": {
+      "text": "Is it an official function?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "group-like-people": {
+      "text": "Do you like these people?",
+      "answers": {
+        "no": "No",
+        "eh": "Eh"
+      }
+    },
+    "group-write-off": {
+      "text": "Can you write this off?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "group-event-type": {
+      "text": "It's a...",
+      "answers": {
+        "performance-reward": "...performance reward",
+        "holiday-party": "...holiday party.",
+        "going-away-party": "...going-away party"
+      }
+    },
+    "group-major-celebration": {
+      "text": "Is this a major celebration?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "group-get-wasted": {
+      "text": "Can you comfortably get wasted?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "group-friday-night": {
+      "text": "Is it a Friday night?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "group-working-long-time": {
+      "text": "Are you planning on working here for a long time?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "group-like-person": {
+      "text": "Do you like this person?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "client-close-deal": {
+      "text": "Why? You're trying to close a deal...",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "client-expense-account": {
+      "text": "Is your expense account big?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "client-dinner-after": {
+      "text": "Do you have to take them to dinner after?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "shared-schmoozing": {
+      "text": "Are you schmoozing to stay on this person's radar?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "shared-have-a-life": {
+      "text": "Do you have a life?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "shared-big-drinker": {
+      "text": "Is he or she a big drinker?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "shared-obligated-keep-up": {
+      "text": "Do you feel obligated to keep up with this person?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "shared-mormon": {
+      "text": "Are they Mormon?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
     }
   },
   "conclusions": {
