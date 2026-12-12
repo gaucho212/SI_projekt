@@ -79,6 +79,91 @@
         "yes": "Yes",
         "no": "No"
       }
+    },
+    "colleague-why": {
+      "text": "Why?",
+      "answers": {
+        "gripe-about-work": "To gripe about work",
+        "ask-advice": "To ask for advice",
+        "give-advice": "To give advice"
+      }
+    },
+    "colleague-expensed": {
+      "text": "Can this be expensed as work drinks?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-companion-male": {
+      "text": "Is your companion male?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-girls-night": {
+      "text": "Is this a girls' night?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-fired": {
+      "text": "Are you about to get fired?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-scheming-promotion": {
+      "text": "Just scheming for a promotion?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-can-help": {
+      "text": "Can this person help you?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-bitchfest": {
+      "text": "Will this morph into a bitchfest?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-invited-you": {
+      "text": "Did he or she invite you out?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-handle-truth": {
+      "text": "Can this person handle the truth?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-performance-warning": {
+      "text": "Is this a performance warning?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "colleague-crier": {
+      "text": "Is he or she a crier?",
+      "answers": {
+        "yes": "Yes",
+        "no": "No"
+      }
     }
   },
   "conclusions": {
