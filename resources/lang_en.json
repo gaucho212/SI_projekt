@@ -328,6 +328,18 @@
       "image": "resources/images/non_alcoholic.png"
     }
   },
+  "stops": {
+    "stop-do-in-office": {
+      "title": "STOP",
+      "description": "Do this in the office.",
+      "image": "resources/images/stop.png"
+    },
+    "stop-get-a-life": {
+      "title": "STOP",
+      "description": "Get a life.",
+      "image": "resources/images/stop.png"
+    }
+  },
   "retries": {
     "retry-not-honest": {
       "title": "Hold on!",
