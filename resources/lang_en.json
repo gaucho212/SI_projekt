@@ -289,55 +289,43 @@
   "conclusions": {
     "martini": {
       "title": "1. Martini",
-      "description": "Someone who orders a vodka martini has an agenda...",
+      "description": "\"Someone who orders a vodka martini has an agenda,\" says New York mixologist Damon Boelte, \"and that is to get drunk.\" Perhaps that's why the one thing bartenders all agree on is that a proper martini is made with gin, not vodka.",
       "image": "resources/images/martini.png"
     },
     "wine": {
       "title": "2. Wine",
-      "description": "Wine is an agenda-free order...",
+      "description": "Wine is an agenda-free order - unless you order an expensive bottle. If you want to appear of-the-moment, opt for a white or red Austrian wine, suggests Boelte. \"The reds are parallel to Burgundian ones, and the whites to German ones.\"",
       "image": "resources/images/wine.png"
     },
     "beer": {
       "title": "3. Beer",
-      "description": "Grabbing beer is a friendly gesture...",
+      "description": "Grabbing beer is a friendly gesture. Resist a Bud Lite and choose a local microbrew. \"The local beer scene is popping off all around the country,\" says mixologist Jayson Wilde of San Francisco's Bourbon & Branch.",
       "image": "resources/images/beer.png"
     },
     "bubbly": {
       "title": "4. Bubbly",
-      "description": "When celebrating with a sparkler...",
+      "description": "When celebrating with a sparkler, Boelte says to choose a \"grower\" champagne such as Egly-Ouriet. These smaller-batch, farmer wines of great quality are value-driven, so this choice will also save your expense account.",
       "image": "resources/images/bubbly.png"
     },
     "fancy-cocktail": {
       "title": "5. Fancy Cocktail",
-      "description": "A more-than-three-ingredient cocktail...",
+      "description": "A frou-frou (oftentimes sweet) cocktail suggests you'll be ready to wrap it up after a drink or two. A sophisticated choice is a Negroni, an Italian drink made of gin, Campari, and vermouth. \"It's the perfect cocktail,\" says Wilde.",
       "image": "resources/images/fancy_cocktail.png"
     },
     "highball": {
       "title": "6. Highball",
-      "description": "If you're in it for the long haul...",
+      "description": "If you're in it for the long haul, try an alcohol base with a non-alcohol mixer, like a traditional gin and tonic. Just avoid rum or Jack and Cokes. \"They're what teenagers drink,\" says Wilde. \"They're like the macaroni and cheese of booze.\"",
       "image": "resources/images/highball.png"
     },
     "lowball": {
       "title": "7. Lowball",
-      "description": "Scotch and bourbon on the rocks...",
+      "description": "Scotch and bourbon on the rocks are popular among men, so ordering one as a woman is a \"total power move,\" says Boelte. Asking if there are smaller-batch spirits behind the bar is a power move for any gender.",
       "image": "resources/images/lowball.png"
     },
     "non-alcoholic": {
       "title": "8. Non-Alcoholic",
-      "description": "Bartender Mindy Kucan of Anvil...",
+      "description": "Bartender Mindy Kucan of Anvil, in Houston, says when you don't want booze, ask for an \"adult soda\"—a code word for something akin to a Shirley Temple. \"Most bartenders love to get creative with those,\" she says.",
       "image": "resources/images/non_alcoholic.png"
-    }
-  },
-  "stops": {
-    "stop-do-in-office": {
-      "title": "STOP",
-      "description": "Do this in the office.",
-      "image": "resources/images/stop.png"
-    },
-    "stop-get-a-life": {
-      "title": "STOP",
-      "description": "Get a life.",
-      "image": "resources/images/stop.png"
     }
   },
   "retries": {
