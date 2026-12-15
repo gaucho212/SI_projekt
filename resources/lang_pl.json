@@ -1,0 +1,349 @@
+{
+  "ui": {
+    "window_title": "Doradca wyboru drinka po pracy",
+    "btn_next": "Dalej",
+    "btn_back": "Wstecz",
+    "btn_restart": "Zacznij od nowa",
+    "btn_retry": "Spróbuj ponownie",
+    "language_label": "Język:"
+  },
+  "questions": {
+    "companion": {
+      "text": "Z kim wychodzisz na drinka po pracy?",
+      "answers": {
+        "boss": "Z szefem",
+        "group": "Z grupą",
+        "colleague": "Ze współpracownikiem",
+        "client": "Z klientem lub partnerem biznesowym"
+      }
+    },
+    "boss-ask-to-drinks": {
+      "text": "Czy to on/ona zaprosił(a) Cię na drinka?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-celebrating": {
+      "text": "Czy coś świętujecie?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-worried-trouble": {
+      "text": "Czy obawiasz się, że masz kłopoty?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-talk-back": {
+      "text": "Czy zamierzasz pyskować?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-asking-raise": {
+      "text": "Czy prosisz o podwyżkę?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-just-promotion": {
+      "text": "Tylko o awans?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-seduce": {
+      "text": "Czy próbujesz poderwać swojego szefa?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-good-idea": {
+      "text": "Czy na pewno uważasz, że to dobry pomysł?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "boss-sleep-with-you": {
+      "text": "Czy on/ona próbuje się z Tobą przespać?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-why": {
+      "text": "Dlaczego?",
+      "answers": {
+        "gripe-about-work": "Żeby ponarzekać na pracę",
+        "ask-advice": "Żeby poprosić o radę",
+        "give-advice": "Żeby udzielić rady"
+      }
+    },
+    "colleague-expensed": {
+      "text": "Czy można to wrzucić w koszty firmowe?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-companion-male": {
+      "text": "Czy Twój towarzysz to mężczyzna?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-girls-night": {
+      "text": "Czy to babski wieczór?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-fired": {
+      "text": "Czy grozi Ci zwolnienie?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-scheming-promotion": {
+      "text": "Knujesz tylko, jak zdobyć awans?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-can-help": {
+      "text": "Czy ta osoba może Ci pomóc?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-bitchfest": {
+      "text": "Czy przerodzi się to w festiwal narzekania?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-invited-you": {
+      "text": "Czy to on/ona Cię zaprosił(a)?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-handle-truth": {
+      "text": "Czy ta osoba zniesie prawdę?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-performance-warning": {
+      "text": "Czy to rozmowa ostrzegawcza dotycząca wyników?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "colleague-crier": {
+      "text": "Czy ta osoba łatwo się wzrusza i płacze?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-official-function": {
+      "text": "Czy to oficjalne spotkanie firmowe?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-like-people": {
+      "text": "Czy lubisz tych ludzi?",
+      "answers": {
+        "no": "Nie",
+        "eh": "Tak sobie"
+      }
+    },
+    "group-write-off": {
+      "text": "Czy możesz to wrzucić w koszty?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-event-type": {
+      "text": "To jest...",
+      "answers": {
+        "performance-reward": "...nagroda za wyniki",
+        "holiday-party": "...impreza świąteczna",
+        "going-away-party": "...impreza pożegnalna"
+      }
+    },
+    "group-major-celebration": {
+      "text": "Czy to jakieś duże świętowanie?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-get-wasted": {
+      "text": "Czy możesz się spokojnie upić?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-friday-night": {
+      "text": "Czy jest to piątkowy wieczór?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-working-long-time": {
+      "text": "Czy planujesz pracować w tej firmie jeszcze długo?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "group-like-person": {
+      "text": "Czy lubisz tę osobę?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "client-close-deal": {
+      "text": "Dlaczego? Próbujesz domknąć transakcję...",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "client-expense-account": {
+      "text": "Czy masz duży budżet reprezentacyjny?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "client-dinner-after": {
+      "text": "Czy musisz potem zabrać ich na kolację?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "shared-schmoozing": {
+      "text": "Czy podlizujesz się, żeby pozostać w kręgu zainteresowań tej osoby?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "shared-have-a-life": {
+      "text": "Czy masz w ogóle życie prywatne?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "shared-big-drinker": {
+      "text": "Czy ta osoba dużo pije?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "shared-obligated-keep-up": {
+      "text": "Czy czujesz obowiązek dotrzymywać jej kroku?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    },
+    "shared-mormon": {
+      "text": "Czy ta osoba jest mormonem?",
+      "answers": {
+        "yes": "Tak",
+        "no": "Nie"
+      }
+    }
+  },
+  "conclusions": {
+    "martini": {
+      "title": "1. Martini",
+      "description": "„Ktoś, kto zamawia martini z wódką, ma ukryty cel” — mówi nowojorski miksolog Damon Boelte — „i tym celem jest się upić”. Być może dlatego jedyną rzeczą, co do której zgadzają się wszyscy barmani, jest to, że prawdziwe martini robi się na ginie, nie na wódce.",
+      "image": "resources/images/martini.png"
+    },
+    "wine": {
+      "title": "2. Wino",
+      "description": "Wino to bezpieczny wybór bez ukrytych intencji — o ile nie zamawiasz drogiej butelki. Jeśli chcesz sprawiać wrażenie osoby na czasie, wybierz białe lub czerwone wino austriackie — radzi Boelte. „Czerwone dorównują burgundzkim, a białe niemieckim”.",
+      "image": "resources/images/wine.png"
+    },
+    "beer": {
+      "title": "3. Piwo",
+      "description": "Wyjście na piwo to przyjacielski gest. Odpuść sobie zwykłego koncerniaka i wybierz lokalne piwo rzemieślnicze. „Lokalna scena piwna rozkwita w całym kraju” — mówi miksolog Jayson Wilde z baru Bourbon & Branch w San Francisco.",
+      "image": "resources/images/beer.png"
+    },
+    "bubbly": {
+      "title": "4. Szampan",
+      "description": "Kiedy świętujesz z bąbelkami, Boelte radzi wybrać szampana od małego producenta (tzw. grower champagne), takiego jak Egly-Ouriet. Te wytwarzane w mniejszych partiach wina świetnej jakości mają rewelacyjny stosunek jakości do ceny, więc przy okazji oszczędzą Twój budżet firmowy.",
+      "image": "resources/images/bubbly.png"
+    },
+    "fancy-cocktail": {
+      "title": "5. Wykwintny koktajl",
+      "description": "Wyszukany (często słodki) koktajl sugeruje, że po jednym lub dwóch drinkach będziesz gotowy kończyć spotkanie. Eleganckim wyborem jest Negroni — włoski koktajl na bazie ginu, Campari i wermutu. „To koktajl idealny” — mówi Wilde.",
+      "image": "resources/images/fancy_cocktail.png"
+    },
+    "highball": {
+      "title": "6. Highball",
+      "description": "Jeśli szykujesz się na długi wieczór, wybierz bazę alkoholową z napojem bezalkoholowym, na przykład klasyczny gin z tonikiem. Unikaj tylko rumu lub Jacka Danielsa z colą. „To piją nastolatkowie” — mówi Wilde. „To taki makaron z serem świata alkoholi”.",
+      "image": "resources/images/highball.png"
+    },
+    "lowball": {
+      "title": "7. Lowball",
+      "description": "Szkocka i burbon na lodzie są popularne wśród mężczyzn, więc zamówienie ich przez kobietę to „ruch pokazujący siłę” — mówi Boelte. Zapytanie barmana o rzemieślnicze, małoseryjne alkohole robi wrażenie niezależnie od płci.",
+      "image": "resources/images/lowball.png"
+    },
+    "non-alcoholic": {
+      "title": "8. Napój bezalkoholowy",
+      "description": "Barmanka Mindy Kucan z lokalu Anvil w Houston radzi: kiedy nie masz ochoty na alkohol, poproś o „dorosłą lemoniadę” — hasło na coś w stylu Shirley Temple. „Większość barmanów uwielbia wykazać się kreatywnością przy takich zamówieniach” — mówi.",
+      "image": "resources/images/non_alcoholic.png"
+    }
+  },
+  "stops": {
+    "stop-do-in-office": {
+      "title": "STOP",
+      "description": "Załatw to w biurze.",
+      "image": "resources/images/stop.png"
+    },
+    "stop-get-a-life": {
+      "title": "STOP",
+      "description": "Znajdź sobie życie.",
+      "image": "resources/images/stop.png"
+    }
+  },
+  "retries": {
+    "retry-not-honest": {
+      "title": "Zaraz, zaraz!",
+      "description": "Nie jesteś ze sobą szczery. Spróbuj ponownie."
+    }
+  }
+}
