@@ -23,7 +23,7 @@ def test_all_decision_paths_and_json_consistency() -> None:
             assert not q_text.startswith("[missing"), f"Brak pytania w JSON: {state.id}"
 
             for ans in state.answers:
-                # Sprawdzamy, czy etykieta odpowiedzi istnieje w JSON
+                # Sprawdzanie czy etykieta odpowiedzi istnieje w JSON
                 assert ans in loader._data["questions"][state.id]["answers"], (
                     f"Brak odpowiedzi '{ans}' dla pytania '{state.id}' w JSON"
                 )

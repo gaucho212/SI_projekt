@@ -96,8 +96,6 @@ QPushButton[langButton="true"]:checked {
 
 
 class MainWindow(QMainWindow):
-    """Generyczne okno GUI dla systemu eksperckiego opartego o CLIPS."""
-
     def __init__(
         self,
         engine: ExpertSystemEngine,
@@ -118,9 +116,6 @@ class MainWindow(QMainWindow):
         self._build_ui()
         self._start_session()
 
-    # ------------------------------------------------------------------
-    # Budowa układu okna
-    # ------------------------------------------------------------------
     def _build_ui(self) -> None:
         central = QWidget()
         self.setCentralWidget(central)
@@ -129,7 +124,6 @@ class MainWindow(QMainWindow):
         root_layout.setContentsMargins(24, 20, 24, 20)
         root_layout.setSpacing(16)
 
-        # Pasek górny: wybór języka (przyciski wygenerowane z plików lang_*.json)
         top_bar = QHBoxLayout()
         top_bar.addStretch()
 
@@ -147,7 +141,6 @@ class MainWindow(QMainWindow):
 
         root_layout.addLayout(top_bar)
 
-        # Karta centralna z przełącznikiem widoków (pytanie / wynik)
         card = QFrame()
         card.setObjectName("card")
         card_layout = QVBoxLayout(card)
@@ -162,7 +155,6 @@ class MainWindow(QMainWindow):
         card_layout.addWidget(self.stack)
         root_layout.addWidget(card, stretch=1)
 
-        # Pasek nawigacji u dołu
         nav_bar = QHBoxLayout()
         self.btn_back = QPushButton()
         self.btn_back.clicked.connect(self._on_back)
@@ -225,9 +217,6 @@ class MainWindow(QMainWindow):
         layout.addStretch()
         return page
 
-    # ------------------------------------------------------------------
-    # Renderowanie stanów z silnika CLIPS
-    # ------------------------------------------------------------------
     def _start_session(self) -> None:
         self.current_state = self.engine.start()
         self._render_current_state()
@@ -254,7 +243,6 @@ class MainWindow(QMainWindow):
         self.stack.setCurrentWidget(self.question_page)
         self.question_label.setText(self.resources.get_question_text(state.id))
 
-        # Czyszczenie poprzednich przycisków odpowiedzi
         self._clear_options()
 
         is_multiple = state.selection_mode == "multiple"
@@ -317,9 +305,6 @@ class MainWindow(QMainWindow):
         self._option_widgets.clear()
         self._radio_group = None
 
-    # ------------------------------------------------------------------
-    # Obsługa zdarzeń użytkownika
-    # ------------------------------------------------------------------
     def _selected_answers(self) -> list[str]:
         return [
             ans_id for ans_id, widget in self._option_widgets
