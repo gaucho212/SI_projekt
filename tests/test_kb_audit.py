@@ -103,18 +103,16 @@ def test_retry_go_back_returns_to_previous_question() -> None:
     assert restored.id == "shared-have-a-life"
 
 
-def test_clips_rules_comply_with_grading_rules() -> None:
-    """Audyt plików .clp: brak if/pętli w regułach, brak salience, brak statycznych deffacts."""
+def test_clips_rules_avoid_control_constructs() -> None:
     forbidden_patterns = {
-        "if w regułach (-50%)": r"\(\s*if\b",
-        "pętla while (-50%)": r"\(\s*while\b",
-        "pętla loop-for-count (-50%)": r"\(\s*loop-for-count\b",
-        "priorytet salience (-20%)": r"\(\s*salience\b",
-        "statyczne deffacts (poprawka!)": r"\(\s*deffacts\b",
+        "if expression": r"\(\s*if\b",
+        "while loop": r"\(\s*while\b",
+        "loop-for-count": r"\(\s*loop-for-count\b",
+        "salience declaration": r"\(\s*salience\b",
+        "deffacts declaration": r"\(\s*deffacts\b",
     }
 
     for clp_file in KB_DIR.glob("*.clp"):
-        # Usuwamy komentarze CLIPS przed sprawdzeniem
         lines = [
             line.split(";", 1)[0]
             for line in clp_file.read_text(encoding="utf-8").splitlines()
@@ -123,12 +121,11 @@ def test_clips_rules_comply_with_grading_rules() -> None:
 
         for reason, pattern in forbidden_patterns.items():
             assert not re.search(pattern, code, flags=re.IGNORECASE), (
-                f"Naruszenie regulaminu ({reason}) w pliku {clp_file.name}"
+                f"Unexpected {reason} in {clp_file.name}"
             )
 
 
-def test_python_layer_has_no_domain_leakage() -> None:
-    """Audyt modularności (-50%): warstwa Pythona nie może zawierać danych przedmiotowych."""
+def test_app_does_not_contain_domain_values() -> None:
     forbidden_domain_terms = [
         "martini",
         "bubbly",
@@ -145,18 +142,16 @@ def test_python_layer_has_no_domain_leakage() -> None:
         content = py_file.read_text(encoding="utf-8").lower()
         for term in forbidden_domain_terms:
             assert term not in content, (
-                f"Wyciek wiedzy dziedzinowej ('{term}') w warstwie Pythona: {py_file.name}"
+                f"Domain value '{term}' found in {py_file.name}"
             )
 
 
-def test_all_language_files_match_knowledge_base() -> None:
-    """Waliduje każdy plik resources/lang_*.json (EN, PL itd.) względem całego drzewa CLIPS."""
+def test_language_resources_cover_clips_dialog() -> None:
     engine = ExpertSystemEngine(KB_DIR)
     base_loader = ResourceLoader(PROJECT_ROOT, default_lang="en")
     languages = base_loader.available_languages()
     assert languages, "Brak plików językowych w resources/"
 
-    # Zbieramy wszystkie ID pytań, odpowiedzi i wyników z silnika
     questions: dict[str, set[str]] = {}
     terminals: set[tuple[str, str]] = set()
 

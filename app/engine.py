@@ -9,16 +9,13 @@ import clips
 
 @dataclass(frozen=True)
 class UIState:
-    """Reprezentacja faktu (ui-state ...) odczytanego z pamięci roboczej CLIPS."""
-    type: str                  # "question" | "conclusion" | "stop" | "retry"
-    id: str                    # symbol pytania lub konkluzji (klucz w JSON)
-    answers: tuple[str, ...]   # możliwe symbole odpowiedzi (dla type == "question")
-    selection_mode: str = "single"  # "single" | "multiple"
+    type: str
+    id: str
+    answers: tuple[str, ...]
+    selection_mode: str = "single"
 
 
 class ExpertSystemEngine:
-    """Generyczny most między GUI a silnikiem wnioskowania CLIPS (clipspy)."""
-
     def __init__(self, kb_dir: Path | str) -> None:
         self.kb_dir = Path(kb_dir)
         self.env = clips.Environment()
@@ -30,7 +27,7 @@ class ExpertSystemEngine:
         if not templates_file.exists():
             raise FileNotFoundError(f"Brak pliku szablonów: {templates_file}")
 
-        # Szablony muszą zostać załadowane przed plikami z regułami
+        # Ładowanie szablonów przed plikami z regułami
         self.env.load(str(templates_file))
 
         for clp_file in sorted(self.kb_dir.glob("*.clp")):
@@ -39,14 +36,12 @@ class ExpertSystemEngine:
             self.env.load(str(clp_file))
 
     def start(self) -> UIState:
-        """Resetuje pamięć roboczą i uruchamia wnioskowanie od początku."""
         self.history.clear()
         self.env.reset()
         self.env.run()
         return self._get_current_ui_state()
 
     def submit_answer(self, question_id: str, values: str | Iterable[str]) -> UIState:
-        """Zapisuje odpowiedź użytkownika jako fakt (answer ...) i wyznacza kolejny stan."""
         if isinstance(values, str):
             normalized = (values,)
         else:
@@ -62,7 +57,6 @@ class ExpertSystemEngine:
         return self._get_current_ui_state()
 
     def go_back(self, steps: int = 1) -> UIState:
-        """Cofa dialog o podaną liczbę kroków poprzez odtworzenie faktów z historii."""
         if steps < 1:
             return self._get_current_ui_state()
 
