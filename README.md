@@ -1,6 +1,6 @@
 # SI_projekt: The After-Work Drink Advisor
 
-System doradzający wybór drinka po pracy oparty na regułowej bazie wiedzy (CLIPS) z GUI w języku Python. Aplikacja dobiera odpowiedniego drinka na spotkanie po pracy na podstawie wyborów użytkownika, odzworowując diagram *The After-Work Drink Chart* (Bloomberg Businessweek).
+System doradzający wybór drinka po pracy oparty na regułowej bazie wiedzy (CLIPS) z GUI w języku Python. Aplikacja dobiera odpowiedniego drinka na spotkanie po pracy na podstawie wyborów użytkownika, odwzorowując diagram *The After-Work Drink Chart* (Bloomberg Businessweek).
 
 ## Autorzy
 
